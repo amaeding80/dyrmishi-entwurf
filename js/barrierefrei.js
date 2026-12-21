@@ -1,6 +1,4 @@
-// Lesehilfe / Barrierefreiheit - Knopf unten links mit kleinem Menü
-// Einstellungen bleiben im Browser gespeichert (localStorage), nichts geht an einen Server.
-// Wird auf Analyse- und Startseite gleich eingebunden.
+// Lesehilfe: Knopf unten links, Einstellungen im Browser speichern
 (function () {
   var SPEICHER = 'praxis-lesehilfe';
   var html = document.documentElement;
@@ -16,11 +14,11 @@
     try { return JSON.parse(localStorage.getItem(SPEICHER)) || {}; } catch (e) { return {}; }
   }
   function speichern(s) {
-    try { localStorage.setItem(SPEICHER, JSON.stringify(s)); } catch (e) { /* privat-modus: dann eben nicht */ }
+    try { localStorage.setItem(SPEICHER, JSON.stringify(s)); } catch (e) { /* Speichern nicht möglich */ }
   }
   var stand = laden();
 
-  // Klassen am <html> setzen (gleiche Logik steht kurz im <head>, damit nichts flackert)
+  // Klassen am html-Element setzen
   function anwenden() {
     for (var i = 1; i < STUFEN.length; i++) html.classList.toggle('a11y-schrift-' + i, stand.schrift === i);
     SCHALTER.forEach(function (s) { html.classList.toggle('a11y-' + s.key, !!stand[s.key]); });

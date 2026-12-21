@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="css/seite.css">
 <link rel="stylesheet" href="../css/barrierefrei.css">
 <script>
-  // JS an + gespeicherte Lesehilfe sofort setzen (sonst flackert es beim Laden)
+  // Lesehilfe sofort setzen, damit nichts flackert
   (function (h) {
     h.className += ' js';
     try {
@@ -27,7 +27,7 @@
 
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 
-<!-- Hinweis Entwurf - klein, damit es nicht stört -->
+<!-- Hinweis Entwurf -->
 <p class="entwurf-hinweis">Entwurf zur Ansicht &middot; <a href="../">zurück zur Analyse</a></p>
 
 <header class="kopf">
@@ -53,13 +53,12 @@
 
 <main id="inhalt" tabindex="-1">
 
-<!-- Hero - heller Verlauf statt Foto, Übernahme steht im wichtigsten Satz.
-     Hauptknopf ist die Online-Buchung: entlastet das Telefon der Praxis -->
+<!-- Hero -->
 <section class="hero-bereich">
   <div class="wrap hero">
     <div class="hero-text">
       <p class="hero-chip">Seit 1. Oktober 2026</p>
-      <h1 class="hero-titel">Ihre Hausarztpraxis in Oberschleißheim &ndash; <span class="unterstrich">jetzt mit Dr.&nbsp;Dyrmishi.</span></h1>
+      <h1 class="hero-titel">Ihre Hausarztpraxis in Oberschleißheim - <span class="unterstrich">jetzt mit Dr.&nbsp;Dyrmishi.</span></h1>
       <p class="hero-sub">Dr. med. Erion Dyrmishi, hausärztlich tätiger Internist, führt die Praxis von Frau Dr. Bajorski-Brandt weiter. An der gewohnten Adresse und mit dem bewährten Praxisteam.</p>
       <div class="hero-btns">
         <a href="#termin" class="btn btn-blau hero-haupt">
@@ -70,23 +69,23 @@
       </div>
     </div>
 
-    <!-- Sprechzeiten-Karte statt Foto. Handy: nur "Heute" (per CSS/JS) -->
+    <!-- Sprechzeiten -->
     <aside class="zeiten-karte" aria-labelledby="karte-titel">
       <h2 class="karte-titel" id="karte-titel">Sprechzeiten</h2>
       <p class="heute-zeile js-heute" hidden></p>
       <table class="js-zeiten karte-tabelle">
-        <tr data-tag="1"><th scope="row">Mo.</th><td>08:00&ndash;12:00 &middot; 14:00&ndash;18:00</td></tr>
-        <tr data-tag="2"><th scope="row">Di.</th><td>08:00&ndash;13:00</td></tr>
-        <tr data-tag="3"><th scope="row">Mi.</th><td>08:00&ndash;12:00</td></tr>
-        <tr data-tag="4"><th scope="row">Do.</th><td>08:00&ndash;12:00 &middot; 13:00&ndash;17:00</td></tr>
-        <tr data-tag="5"><th scope="row">Fr.</th><td>08:00&ndash;12:00</td></tr>
+        <tr data-tag="1"><th scope="row">Mo.</th><td>08:00-12:00 &middot; 14:00-18:00</td></tr>
+        <tr data-tag="2"><th scope="row">Di.</th><td>08:00-13:00</td></tr>
+        <tr data-tag="3"><th scope="row">Mi.</th><td>08:00-12:00</td></tr>
+        <tr data-tag="4"><th scope="row">Do.</th><td>08:00-12:00 &middot; 13:00-17:00</td></tr>
+        <tr data-tag="5"><th scope="row">Fr.</th><td>08:00-12:00</td></tr>
       </table>
-      <a class="alle-zeiten" href="#sprechzeiten">Alle Sprechzeiten und Notdienst &rarr;</a>
+      <a class="alle-zeiten" href="#sprechzeiten">Alle Sprechzeiten und Notdienst</a>
     </aside>
   </div>
 </section>
 
-<!-- Zwei Wege: wer schon da war / wer neu ist (Idee von One Medical) -->
+<!-- Zwei Wege -->
 <section class="wege" aria-label="Schnellzugang">
   <div class="wrap wege-inner">
     <div class="weg weg-stamm">
@@ -102,7 +101,6 @@
     <div class="weg weg-neu" id="neu">
       <h2 class="weg-titel">Zum ersten Mal hier?</h2>
       <p class="weg-text">Herzlich willkommen. Das Wichtigste für Ihren ersten Besuch:</p>
-      <!-- Platzhalter: Antworten mit Dr. Dyrmishi abstimmen, nichts erfinden -->
       <ul class="weg-liste weg-fragen">
         <li><h3>Brauche ich einen Termin?</h3><p class="platzhalter">wird mit der Praxis abgestimmt</p></li>
         <li><h3>Was bringe ich mit?</h3><p class="platzhalter">wird mit der Praxis abgestimmt</p></li>
@@ -113,12 +111,10 @@
   </div>
 </section>
 
-<!-- Online-Termin - Beispiel einer Buchung in drei Schritten.
-     Attrappe: Gründe und freie Zeiten sind Beispiele, es wird nichts gebucht.
-     Später über einen Buchungsdienst nach Wahl der Praxis -->
+<!-- Online-Termin, nur Beispiel -->
 <section class="abschnitt abschnitt-termin" id="termin">
   <div class="wrap">
-    <p class="beispiel-chip reveal">Beispiel &ndash; wird mit Ihnen abgestimmt</p>
+    <p class="beispiel-chip reveal">Beispiel - wird mit Ihnen abgestimmt</p>
     <h2 class="reveal">Termin online buchen</h2>
     <p class="abschnitt-text reveal">In drei Schritten, rund um die Uhr und ohne Warteschleife.</p>
 
@@ -137,7 +133,7 @@
           </div>
         </fieldset>
 
-        <!-- Schritt 2: Tag + Uhrzeit (Tage und Zeiten setzt seite.js aus den Sprechzeiten) -->
+        <!-- Schritt 2: Tag und Uhrzeit -->
         <fieldset class="schritt">
           <legend><span class="schritt-nr" aria-hidden="true">2</span>Tag und Uhrzeit</legend>
           <div class="tage js-tage"></div>
@@ -174,7 +170,7 @@
   </div>
 </section>
 
-<!-- Wechsel - Brief von Frau Dr. Bajorski-Brandt (Original-Text von ihrer Seite, gekürzt) -->
+<!-- Wechsel -->
 <section class="abschnitt abschnitt-wechsel" id="wechsel">
   <div class="wrap wechsel">
     <div class="wechsel-text">
@@ -187,7 +183,6 @@
         <figcaption>Dr. med. Alexandra Bajorski-Brandt</figcaption>
       </figure>
     </div>
-    <!-- Platzhalter: hier gehört ein Gruß von Dr. Dyrmishi selbst hin -->
     <div class="gruss-platz reveal">
       <span class="gruss-label">Platz für Ihre Begrüßung</span>
       <p class="gruss-titel">Liebe Patientinnen und Patienten,</p>
@@ -197,17 +192,17 @@
   </div>
 </section>
 
-<!-- Sprechzeiten ausführlich + Notfall -->
+<!-- Sprechzeiten und Notfall -->
 <section class="abschnitt abschnitt-zeiten" id="sprechzeiten">
   <div class="wrap zeiten">
     <div>
       <h2 class="reveal">Sprechzeiten</h2>
       <table class="zeiten-tabelle js-zeiten reveal">
-        <tr data-tag="1"><th scope="row">Montag</th><td>08:00 &ndash; 12:00 Uhr</td><td>14:00 &ndash; 18:00 Uhr</td></tr>
-        <tr data-tag="2"><th scope="row">Dienstag</th><td>08:00 &ndash; 13:00 Uhr</td><td></td></tr>
-        <tr data-tag="3"><th scope="row">Mittwoch</th><td>08:00 &ndash; 12:00 Uhr</td><td></td></tr>
-        <tr data-tag="4"><th scope="row">Donnerstag</th><td>08:00 &ndash; 12:00 Uhr</td><td>13:00 &ndash; 17:00 Uhr</td></tr>
-        <tr data-tag="5"><th scope="row">Freitag</th><td>08:00 &ndash; 12:00 Uhr</td><td></td></tr>
+        <tr data-tag="1"><th scope="row">Montag</th><td>08:00 - 12:00 Uhr</td><td>14:00 - 18:00 Uhr</td></tr>
+        <tr data-tag="2"><th scope="row">Dienstag</th><td>08:00 - 13:00 Uhr</td><td></td></tr>
+        <tr data-tag="3"><th scope="row">Mittwoch</th><td>08:00 - 12:00 Uhr</td><td></td></tr>
+        <tr data-tag="4"><th scope="row">Donnerstag</th><td>08:00 - 12:00 Uhr</td><td>13:00 - 17:00 Uhr</td></tr>
+        <tr data-tag="5"><th scope="row">Freitag</th><td>08:00 - 12:00 Uhr</td><td></td></tr>
       </table>
     </div>
     <div class="notfall reveal">
@@ -220,15 +215,15 @@
   </div>
 </section>
 
-<!-- Online erledigen - Rezept, Anamnesebogen, Downloads. Alles Attrappe, Downloads sind Platzhalter -->
+<!-- Online erledigen -->
 <section class="abschnitt abschnitt-online" id="online">
   <div class="wrap">
-    <p class="beispiel-chip reveal">Beispiel &ndash; wird mit Ihnen abgestimmt</p>
+    <p class="beispiel-chip reveal">Beispiel - wird mit Ihnen abgestimmt</p>
     <h2 class="reveal">Rezepte und Unterlagen online</h2>
     <p class="abschnitt-text reveal">Auch das geht ohne Anruf und ohne E-Mail: in Ruhe von zu Hause, wann es Ihnen passt.</p>
 
     <div class="online">
-      <!-- Rezept / Überweisung für Stammpatienten -->
+      <!-- Rezept -->
       <div class="online-punkt reveal" id="rezept">
         <h3>Rezept oder Überweisung anfragen</h3>
         <p>Für Patientinnen und Patienten, die schon bei uns sind: Folgerezept oder Überweisung online anfragen.</p>
@@ -240,7 +235,7 @@
         <p>Fragen zu Vorerkrankungen und Medikamenten schon zu Hause beantworten. Das spart Zeit im Wartezimmer.</p>
         <a href="#anamnese" class="btn btn-rahmen" data-demo="anamnese">Bogen online ausfüllen</a>
       </div>
-      <!-- Downloads - nur Beispiel-Titel, keine echten Dokumente -->
+      <!-- Downloads -->
       <div class="online-punkt reveal" id="downloads">
         <h3>Zum Herunterladen</h3>
         <ul class="downloads">
@@ -252,7 +247,7 @@
   </div>
 </section>
 
-<!-- Leistungen - schlichte Liste statt Kacheln. Auswahl aus dem bisherigen Angebot, wird abgestimmt -->
+<!-- Leistungen -->
 <section class="abschnitt abschnitt-leistungen" id="leistungen">
   <div class="wrap">
     <h2 class="reveal">Hausärztliche Versorgung</h2>
@@ -269,13 +264,13 @@
   </div>
 </section>
 
-<!-- Anfahrt - Adresse groß als Farbfläche, Karte erst nach Klick (Datenschutz) -->
+<!-- Anfahrt -->
 <section class="abschnitt abschnitt-anfahrt" id="anfahrt">
   <div class="wrap anfahrt">
     <div>
       <h2 class="reveal">So finden Sie uns</h2>
       <p class="reveal">Die Praxis liegt im HIT-Gebäude in Oberschleißheim, im 1.&nbsp;Stock.</p>
-      <a href="#anfahrt" class="btn btn-blau reveal" data-demo="route">Route planen&nbsp;&rarr;</a>
+      <a href="#anfahrt" class="btn btn-blau reveal" data-demo="route">Route planen</a>
     </div>
     <address class="adress-block reveal">
       <span class="adress-klein">Praxis Dr. med. Erion Dyrmishi</span>
@@ -286,7 +281,7 @@
   </div>
 </section>
 
-<!-- Kontakt - am schnellsten online. Telefon und Fax nur klein, für alle, die es brauchen -->
+<!-- Kontakt -->
 <section class="abschnitt abschnitt-kontakt" id="kontakt">
   <div class="wrap kontakt">
     <div>
@@ -319,7 +314,7 @@
   <p class="wrap fuss-klein">Entwurf von Alexander Mäding, Webdesign für Praxen &middot; Angaben von dr-bajorski.de, Stand 11.10.2026</p>
 </footer>
 
-<!-- Handy: Leiste unten mit Online-Buchung und Rezept (kein Anruf-Knopf, das Telefon soll entlastet werden) -->
+<!-- Leiste unten auf dem Handy -->
 <div class="handy-leiste">
   <a href="#termin" class="btn btn-blau">Termin buchen</a>
   <a href="#rezept" class="btn btn-rahmen">Rezept</a>

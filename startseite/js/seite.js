@@ -1,6 +1,4 @@
-// Startseite Entwurf Dyrmishi
-
-// Menü auf/zu
+// Menü auf und zu
 (function () {
   var btn = document.querySelector('.burger');
   var menue = document.getElementById('hauptmenue');
@@ -18,7 +16,7 @@
   });
 })();
 
-// heutigen Tag in den Sprechzeiten markieren + Zeile "Heute" für die Handy-Karte
+// heutigen Tag markieren und Zeile Heute setzen
 (function () {
   var tag = new Date().getDay(); // 0 = Sonntag
   var namen = ['So.', 'Mo.', 'Di.', 'Mi.', 'Do.', 'Fr.', 'Sa.'];
@@ -38,7 +36,7 @@
   zeile.hidden = false;
 })();
 
-// Attrappen - auf der Vorschau passiert nichts Echtes
+// Attrappen, auf der Vorschau passiert nichts Echtes
 (function () {
   var hinweis = document.getElementById('hinweis');
   var texte = {
@@ -62,7 +60,7 @@
       zeigen(el);
     });
   });
-  // Notruf-Links (116 117, 112): am Computer nur Hinweis, auf dem Handy echt anrufen lassen
+  // Notruf-Links: am Computer nur Hinweis, auf dem Handy anrufen
   if (!window.matchMedia('(pointer: coarse)').matches) {
     document.querySelectorAll('a[href^="tel:"]').forEach(function (a) {
       a.addEventListener('click', function (e) {
@@ -94,7 +92,7 @@
   els.forEach(function (el) { io.observe(el); });
 })();
 
-// Handy-Leiste erst zeigen, wenn die Buttons im Hero weggescrollt sind (sonst doppelt)
+// Handy-Leiste erst zeigen, wenn die Hero-Knöpfe weg sind
 (function () {
   var leiste = document.querySelector('.handy-leiste');
   var btns = document.querySelector('.hero-btns');
@@ -104,7 +102,7 @@
   }, { threshold: 0 }).observe(btns);
 })();
 
-// Online-Termin (Beispiel): nächste 5 Sprechtage, freie Zeiten aus den Sprechzeiten, nichts wird gebucht
+// Online-Termin als Beispiel, es wird nichts gebucht
 (function () {
   var form = document.getElementById('buchung');
   if (!form) return;
@@ -116,7 +114,7 @@
   var LANG = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'];
   // Sprechzeiten wie oben, in Minuten [von, bis]
   var ZEITEN = { 1: [[480, 720], [840, 1080]], 2: [[480, 780]], 3: [[480, 720]], 4: [[480, 720], [780, 1020]], 5: [[480, 720]] };
-  // Beispiel-Zeiten - absichtlich nicht alle, damit es nach "fast voll" aussieht
+  // Beispiel-Zeiten, nicht alle Slots
   var MUSTER = [495, 540, 585, 630, 675, 810, 870, 915, 960, 1035];
 
   function zweistellig(n) { return (n < 10 ? '0' : '') + n; }
@@ -166,7 +164,7 @@
       return;
     }
     var t = tage[+tag.value];
-    hinweis.textContent = 'Beispiel – es wurde nichts gebucht. So sähe es aus: ' + grund.value + ' am ' + LANG[t.getDay()] + ', ' +
+    hinweis.textContent = 'Beispiel: es wurde nichts gebucht. So sähe es aus: ' + grund.value + ' am ' + LANG[t.getDay()] + ', ' +
       t.getDate() + '.' + (t.getMonth() + 1) + '., um ' + zeit.value + ' Uhr. Sie bekämen sofort eine Bestätigung und am Vortag eine Erinnerung per E-Mail oder SMS. Absagen oder verschieben ginge über den Link darin.';
   });
 })();
