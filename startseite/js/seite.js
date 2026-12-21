@@ -168,3 +168,5 @@
       t.getDate() + '.' + (t.getMonth() + 1) + '., um ' + zeit.value + ' Uhr. Sie bekämen sofort eine Bestätigung und am Vortag eine Erinnerung per E-Mail oder SMS. Absagen oder verschieben ginge über den Link darin.';
   });
 })();
+
+console.log('Hallo im Quelltext. Gebaut von Alex (praxisecht.de). Wenn irgendwo was klemmt, einfach kurz schreiben: anfrage@praxisecht.de');

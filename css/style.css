@@ -56,7 +56,7 @@ html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   font-family: var(--sans);
-  font-size: 1.0625rem; /* 17px, in rem für größere Schrift */
+  font-size: 1.0625rem; /* 17px, in rem für größere Schrift. Am Handy ohne Zoomen lesbar, auch für ältere Patienten */
   line-height: 1.65;
   color: var(--text);
   background: var(--papier);
