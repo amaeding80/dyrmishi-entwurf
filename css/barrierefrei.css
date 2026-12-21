@@ -1,5 +1,4 @@
-/* Lesehilfe / Barrierefreiheit - Knopf, Menü und die Einstellungen selbst
-   (für Analyse- und Startseite, Farben über die Variablen der jeweiligen Seite) */
+/* Lesehilfe */
 
 .a11y-knopf {
   position: fixed;
@@ -108,21 +107,21 @@
   .a11y-knopf-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .a11y-menue { left: 12px; bottom: 156px; max-height: calc(100vh - 180px); }
 }
-/* Handy quer: nur Symbol, links unten (Anruf-Knopf ist rechts) */
+/* Handy quer: nur Symbol */
 @media (max-height: 500px) {
   .a11y-knopf { left: 12px; bottom: 12px; width: 52px; padding: 0; justify-content: center; }
   .a11y-knopf-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .a11y-menue { bottom: 72px; max-height: calc(100vh - 84px); }
 }
 
-/* ---------- die Einstellungen ---------- */
+/* Einstellungen */
 
-/* Schrift größer: alles in rem wächst mit */
+/* Schrift größer */
 html.a11y-schrift-1 { font-size: 112.5%; }
 html.a11y-schrift-2 { font-size: 125%; }
 html.a11y-schrift-3 { font-size: 137.5%; }
 
-/* Hoher Kontrast: Grautöne werden schwarz, Flächen weiß, Blau dunkler, Linien kräftig */
+/* Hoher Kontrast */
 html.a11y-kontrast {
   --text: #000;
   --grau: #1a1a1a;
@@ -155,7 +154,7 @@ html.a11y-kontrast .feld textarea { border: 2px solid #000; }
 /* Links unterstreichen */
 html.a11y-links a { text-decoration: underline !important; text-decoration-thickness: 2px !important; text-underline-offset: 3px; }
 
-/* Mehr Abstand (nach WCAG 1.4.12) */
+/* Mehr Abstand */
 html.a11y-abstand body { letter-spacing: .05em; word-spacing: .14em; }
 html.a11y-abstand p,
 html.a11y-abstand li,

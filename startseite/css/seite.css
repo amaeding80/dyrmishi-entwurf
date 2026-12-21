@@ -1,6 +1,6 @@
-/* Entwurf Startseite Dyrmishi - eigene Seite, gleiche Farben wie die Analyse */
+/* Startseite */
 
-/* Schriften lokal (OFL): DM Sans für Überschriften (freundlich, modern), Source Sans 3 für Text (offen, gut lesbar) */
+/* Schriften lokal */
 @font-face {
   font-family: "DM Sans";
   src: url("../../fonts/dm-sans-latin-600-normal.woff2") format("woff2");
@@ -26,9 +26,7 @@
   font-display: swap;
 }
 
-/* Farben: helles Himmelblau als Grund, warmes Pfirsich als Akzent, kräftiges Blau für Knöpfe.
-   Bewusst nicht Arzt-Grün und nicht dunkel-förmlich (Alex: "sieht nach Kanzlei aus").
-   Kontraste: Weiß auf Blau 5,3:1 · Akzent auf Papier 6,2:1 · Grau auf Himmel 5,6:1 · Pfirsich auf Tiefblau 6,8:1 */
+/* Farben */
 :root {
   --himmel: #dcecf8;
   --himmel-hell: #eef5fb;
@@ -57,7 +55,7 @@ html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   font-family: var(--sans);
-  font-size: 1.1875rem; /* 19px wie NHS, in rem damit "Schrift größer" greift */
+  font-size: 1.1875rem; /* 19px, in rem für größere Schrift */
   line-height: 1.6;
   color: var(--text);
   background: var(--papier);
@@ -85,7 +83,7 @@ main:focus { outline: none; }
 .wrap { max-width: 1160px; margin: 0 auto; padding: 0 32px; }
 section[id] { scroll-margin-top: 84px; }
 
-/* Zum Inhalt springen - nur bei Tastatur sichtbar */
+/* Sprunglink, nur bei Tastatur */
 .skip {
   position: absolute;
   left: 12px;
@@ -162,7 +160,7 @@ section[id] { scroll-margin-top: 84px; }
 .menue .menue-kontakt:hover { background: var(--blau-dunkel); color: #fff; text-decoration: none; }
 .burger { display: none; }
 
-/* Hero - heller Himmel-Verlauf, keine Deko-Formen, kein Foto */
+/* Hero */
 .hero-bereich {
   background: linear-gradient(180deg, var(--himmel) 0%, var(--himmel-hell) 100%);
   color: var(--text);
@@ -194,7 +192,7 @@ section[id] { scroll-margin-top: 84px; }
   max-width: 12.5em;
   hyphens: manual;
 }
-/* Akzent: Pfirsich-Textmarker unter dem neuen Namen */
+/* Name hervorheben */
 .unterstrich {
   background-image: linear-gradient(var(--pfirsich), var(--pfirsich));
   background-size: 100% .34em;
@@ -256,7 +254,7 @@ section[id] { scroll-margin-top: 84px; }
   color: var(--akzent) !important;
   font-size: .82rem !important;
 }
-/* Schnell-Links als kompakte Knöpfe nebeneinander (auch auf dem Handy in einer Reihe) */
+/* Schnell-Links */
 .weg-links { margin: 18px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
 .weg-links a {
   display: flex; align-items: center; justify-content: center;
@@ -331,7 +329,7 @@ section[id] { scroll-margin-top: 84px; }
 .notfall-nr:hover { color: #fff; }
 .notfall-112 { color: #fff; text-decoration: underline; text-decoration-color: #e0675a; text-decoration-thickness: 3px; text-underline-offset: 6px; }
 
-/* Leistungen - schlichte Liste */
+/* Leistungen */
 .leistungen {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -392,7 +390,7 @@ section[id] { scroll-margin-top: 84px; }
   transition: background .2s, color .2s;
   cursor: pointer;
 }
-/* Hauptknopf blau, Zweitknopf weiß mit blauem Rahmen */
+/* Knopf-Varianten */
 .btn-blau { background: var(--blau); color: #fff; }
 .btn-blau:hover { background: var(--blau-dunkel); color: #fff; }
 .btn-rahmen { border-color: var(--blau); color: var(--blau); background: #fff; }
@@ -424,14 +422,14 @@ section[id] { scroll-margin-top: 84px; }
 }
 .hinweis-toast.an { opacity: 1; transform: translate(-50%, 0); }
 
-/* Einblenden beim Scrollen - nur mit JS, dezent */
+/* Einblenden, nur mit JS */
 .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
 .js .reveal.sichtbar { opacity: 1; transform: none; }
 
 
-/* ================= Responsive ================= */
+/* Responsive */
 
-/* 1024: Fachrichtung gekürzt statt ausgeblendet */
+/* schmale Kopfzeile */
 @media (max-width: 1100px) {
   .menue a { padding: 12px 8px; }
   .nur-breit { display: none; }
@@ -439,7 +437,7 @@ section[id] { scroll-margin-top: 84px; }
   .hero { gap: 40px; }
 }
 
-/* Tablet: Menü wird zum Burger, Hero bleibt zweispaltig bis 760 */
+/* Tablet: Burger-Menü */
 @media (max-width: 960px) {
   .burger {
     display: flex;
@@ -498,9 +496,8 @@ section[id] { scroll-margin-top: 84px; }
   .hero-sub { font-size: 1.02rem; }
   .hero-btns { margin-top: 20px; }
   .hero-btns .btn { flex: 1 1 auto; }
-  /* Telefon steht in der Karte, im Hero nur einmal */
   .btn { white-space: nowrap; padding: 12px 20px; }
-  /* Karte: nur "Heute" + Telefon */
+  /* Karte: nur die Zeile Heute */
   .zeiten-karte { padding: 20px 20px 16px; }
   .karte-titel { font-size: 1.1rem; margin-bottom: 4px; }
   .js .karte-tabelle { display: none; }
@@ -517,7 +514,7 @@ section[id] { scroll-margin-top: 84px; }
   .zeiten-tabelle tr.heute { background: var(--pfirsich-hell); }
   .zeiten-tabelle tr.heute th, .zeiten-tabelle tr.heute td { background: none; }
   .zeiten-tabelle tr.heute th { padding-left: 12px; }
-  /* Leistungen: schlichte Liste, eine Spalte */
+  /* Leistungen einspaltig */
   .leistungen { grid-template-columns: 1fr; }
   .leistungen > div { padding: 14px 0; }
   .leistungen dt { font-size: 1.12rem; }
@@ -552,7 +549,7 @@ section[id] { scroll-margin-top: 84px; }
   .btn { font-size: .95rem; padding: 12px 16px; }
 }
 
-/* Handy quer: Kopf nicht festkleben, Leiste weg (zu wenig Höhe) */
+/* Handy quer */
 @media (max-height: 500px) and (orientation: landscape) {
   .kopf { position: static; }
   .handy-leiste { display: none; }
@@ -566,7 +563,7 @@ section[id] { scroll-margin-top: 84px; }
   .btn, .handy-leiste { transition: none; }
 }
 
-/* ---------- Online erledigen (Beispiel) ---------- */
+/* Online erledigen */
 .abschnitt-online { background: var(--papier); border-top: 1px solid var(--linie); }
 .beispiel-chip {
   display: inline-block;
@@ -615,13 +612,13 @@ section[id] { scroll-margin-top: 84px; }
   .weg-links a { min-height: 48px; padding: 6px 4px; font-size: .88rem; line-height: 1.2; }
 }
 
-/* Kontakt: drei Online-Wege als Knöpfe, Telefon nur klein in der Liste */
+/* Kontaktwege */
 .kontakt-wege { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
 @media (max-width: 720px) {
   .kontakt-wege .btn { flex: 1 1 100%; }
 }
 
-/* ---------- Online-Termin (Beispiel) ---------- */
+/* Online-Termin */
 .abschnitt-termin { background: var(--papier); }
 .buchung { display: grid; grid-template-columns: 1.5fr .62fr; gap: 40px; align-items: start; }
 .buchung-form {
@@ -639,7 +636,7 @@ section[id] { scroll-margin-top: 84px; }
   background: var(--pfirsich); color: var(--text);
   font-size: 1rem;
 }
-/* Auswahl-Karten: echte Radio-Buttons, große Tippflächen */
+/* Auswahl-Karten */
 .wahl-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .wahl, .tag, .slot { position: relative; display: block; cursor: pointer; }
 .wahl input, .tag input, .slot input { position: absolute; opacity: 0; width: 1px; height: 1px; }

@@ -1,6 +1,6 @@
-/* Entwurf Dyrmishi - Analyse-Seite */
+/* Analyse-Seite */
 
-/* Schriften lokal (OFL): DM Sans für Überschriften (freundlich, modern), Source Sans 3 für Text (offen, gut lesbar) */
+/* Schriften lokal */
 @font-face {
   font-family: "DM Sans";
   src: url("../fonts/dm-sans-latin-600-normal.woff2") format("woff2");
@@ -26,9 +26,7 @@
   font-display: swap;
 }
 
-/* Farben: helles Himmelblau als Grund, warmes Pfirsich als Akzent, kräftiges Blau für Knöpfe.
-   Bewusst nicht Arzt-Grün und nicht dunkel-förmlich (Alex: "sieht nach Kanzlei aus").
-   Kontraste: Weiß auf Blau 5,3:1 · Akzent auf Papier 6,2:1 · Grau auf Himmel 5,6:1 · Pfirsich auf Tiefblau 6,8:1 */
+/* Farben */
 :root {
   --himmel: #dcecf8;
   --himmel-hell: #eef5fb;
@@ -58,7 +56,7 @@ html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   font-family: var(--sans);
-  font-size: 1.0625rem; /* 17px, in rem damit "Schrift größer" greift */
+  font-size: 1.0625rem; /* 17px, in rem für größere Schrift */
   line-height: 1.65;
   color: var(--text);
   background: var(--papier);
@@ -75,7 +73,7 @@ h1, h2, h3, h4 {
 h1 { font-size: clamp(2.05rem, 5vw, 3.4rem); line-height: 1.1; letter-spacing: -.03em; }
 h2 { font-size: clamp(1.7rem, 3.3vw, 2.45rem); letter-spacing: -.02em; }
 h3 { font-size: 1.28rem; }
-/* Name in der Anrede: Pfirsich-Textmarker wie auf der Startseite */
+/* Name in der Anrede */
 h1 em {
   font-style: normal;
   background-image: linear-gradient(var(--pfirsich), var(--pfirsich));
@@ -141,7 +139,7 @@ section[id] { scroll-margin-top: 64px; }
 }
 .topnav a:hover { color: var(--blau); }
 
-/* Intro - heller Himmel-Verlauf wie der Hero der Startseite, keine Deko-Formen */
+/* Intro */
 .intro {
   position: relative;
   overflow: hidden;
@@ -157,8 +155,6 @@ section[id] { scroll-margin-top: 64px; }
   text-decoration: none;
   font-weight: 700;
 }
-.weiter span { display: inline-block; transition: transform .3s; }
-.weiter:hover span { transform: translateY(3px); }
 
 /* Abschnitte */
 .abschnitt { padding: clamp(64px, 10vw, 110px) 0; }
@@ -200,7 +196,7 @@ section[id] { scroll-margin-top: 64px; }
   transform: rotate(-45deg);
 }
 
-/* Vorher - kleiner Ausschnitt der jetzigen Seite */
+/* Vorher */
 .vorher {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -398,7 +394,7 @@ section[id] { scroll-margin-top: 64px; }
   font-size: .9rem;
 }
 
-/* ---------- Beispiel - Browserfenster ---------- */
+/* Beispiel Browserfenster */
 .browser {
   border-radius: 26px;
   overflow: hidden;
@@ -427,7 +423,7 @@ section[id] { scroll-margin-top: 64px; }
   text-overflow: ellipsis;
 }
 
-/* Beispiel - gleich aufgebaut wie startseite/ (dort Änderungen mitziehen) */
+/* Beispiel, Aufbau wie startseite/ */
 .demo { background: var(--papier); }
 
 .demo-nav {
@@ -465,7 +461,7 @@ section[id] { scroll-margin-top: 64px; }
 .demo-menu-kontakt { padding: 6px 14px; border-radius: 10px; background: var(--blau); color: #fff; font-weight: 700; }
 .demo-burger { display: none; }
 
-/* Hero - heller Himmel-Verlauf, Karte rechts (wie startseite/) */
+/* Hero */
 .hero {
   display: grid;
   grid-template-columns: 1.3fr .7fr;
@@ -507,7 +503,7 @@ section[id] { scroll-margin-top: 64px; }
 .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
 .hero .btn-rahmen { background: #fff; }
 
-/* Karte mit Sprechzeiten - statt Foto */
+/* Sprechzeiten */
 .zeiten-karte {
   background: #fff;
   color: var(--text);
@@ -522,7 +518,7 @@ section[id] { scroll-margin-top: 64px; }
 .zeiten-karte tr.heute td { font-weight: 700; color: var(--text); }
 .alle-zeiten { display: block; padding-top: 12px; font-size: .85rem; font-weight: 700; }
 
-/* "Sie kennen uns schon?" - drei Punkte unter dem Hero */
+/* Drei Punkte unter dem Hero */
 .demo-bleibt {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -534,11 +530,11 @@ section[id] { scroll-margin-top: 64px; }
 .demo-bleibt h5 { margin: 0 0 2px; font-size: 1rem; }
 .demo-bleibt p { margin: 0; font-size: .9rem; color: var(--grau); }
 
-/* Link zur kompletten Startseite unter dem Beispiel */
+/* Link zur Startseite */
 .beispiel-mehr { margin: 28px 0 0; text-align: center; }
 .beispiel-mehr .btn { white-space: normal; text-align: center; }
 
-/* Hinweis bei Klick im Beispiel - als Toast unten */
+/* Hinweis bei Klick im Beispiel */
 .demo-hinweis {
   position: fixed;
   left: 50%;
@@ -584,7 +580,7 @@ section[id] { scroll-margin-top: 64px; }
 .btn-rahmen { border-color: var(--blau); color: var(--blau); background: transparent; }
 .btn-rahmen:hover { background: var(--himmel-hell); color: var(--blau-dunkel); }
 
-/* WhatsApp bewusst nicht grün, sondern Pfirsich passend zur Seite (Text 11:1) */
+/* WhatsApp-Knopf */
 .btn-wa {
   background: var(--pfirsich);
   color: var(--text);
@@ -624,7 +620,7 @@ section[id] { scroll-margin-top: 64px; }
 .footer p { margin: 0 0 .5em; }
 .footer-klein { font-size: .8rem; opacity: .8; }
 
-/* Sticky Kontakt - Desktop: Pillen unten rechts */
+/* Kontakt unten rechts */
 .sticky-kontakt {
   position: fixed;
   right: 28px;
@@ -650,7 +646,7 @@ section[id] { scroll-margin-top: 64px; }
 .sticky-kontakt .btn-wa { border-color: var(--pfirsich); }
 .sticky-kontakt.weg { opacity: 0; transform: translateY(20px); pointer-events: none; }
 
-/* Scroll Animation - nur wenn JS an */
+/* Einblenden, nur mit JS */
 .js .reveal {
   opacity: 0;
   transform: translateY(18px);
@@ -662,7 +658,7 @@ section[id] { scroll-margin-top: 64px; }
 .js .kacheln .reveal:nth-child(3n) { transition-delay: .16s; }
 
 
-/* ================= Responsive ================= */
+/* Responsive */
 
 @media (max-width: 1180px) {
   .hero { grid-template-columns: 1.25fr .75fr; gap: 32px; }
@@ -672,7 +668,7 @@ section[id] { scroll-margin-top: 64px; }
   .wrap { padding-right: 76px; }
 }
 
-/* schwebende Pillen verdecken sonst Text - darunter nur runde Icons */
+/* schmale Ansicht: nur runde Icons */
 @media (max-width: 1380px), (max-height: 500px) {
   .sticky-kontakt { right: 12px; bottom: 12px; gap: 12px; }
   .sticky-kontakt a {
@@ -739,7 +735,7 @@ section[id] { scroll-margin-top: 64px; }
   .footer { padding-bottom: 96px; } /* Platz für die Leiste unten */
 }
 
-/* Handy hoch: Leiste unten statt Icons */
+/* Handy hoch: Leiste unten */
 @media (max-width: 720px) and (min-height: 501px) {
   .sticky-kontakt {
     left: 0; right: 0; bottom: 0;
@@ -785,7 +781,7 @@ section[id] { scroll-margin-top: 64px; }
   .btn, .sticky-kontakt { transition: none; }
 }
 
-/* Zum Inhalt springen - nur bei Tastatur sichtbar */
+/* Sprunglink, nur bei Tastatur */
 .skip {
   position: absolute;
   left: 12px;
@@ -798,6 +794,6 @@ section[id] { scroll-margin-top: 64px; }
 }
 .skip:focus { top: 12px; color: #fff; }
 
-/* Entlastung hervorheben: die wichtigste Kachel */
+/* Wichtigste Kachel */
 .kachel-betont { border-top: 4px solid var(--blau); background: var(--pfirsich-hell); }
 .link-pfeil { font-weight: 700; color: var(--blau); text-underline-offset: 3px; }
