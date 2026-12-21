@@ -1,4 +1,5 @@
 // Kontaktdaten hier ändern
+// Kein Tracking und keine fremden Skripte, deshalb braucht die Seite kein Cookie-Banner
 var KONTAKT_MAIL = 'anfrage@praxisecht.de';
 var WHATSAPP_NR = '4917643433973';
 var WA_TEXT = 'Hallo Herr Mäding, ich habe mir Ihre Analyse zu meiner Praxis-Website angesehen und hätte gern mehr Informationen.';
@@ -86,3 +87,5 @@ var MAIL_BETREFF = 'Website-Analyse Praxis Dr. Dyrmishi';
     new IntersectionObserver(function (e) { kontaktSicht = e[0].isIntersecting; update(); }, { threshold: 0.15 }).observe(kontakt);
   }
 })();
+
+console.log('Hallo im Quelltext. Gebaut von Alex (praxisecht.de). Wenn irgendwo was klemmt, einfach kurz schreiben: anfrage@praxisecht.de');

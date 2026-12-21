@@ -1,0 +1,10 @@
+/* TEAM */
+Name: Alexander Maeding
+Ort: Muenchen
+Seite: praxisecht.de
+Kontakt: anfrage@praxisecht.de
+
+/* SITE */
+Stand: Dezember 2026
+Sprache: Deutsch
+Doctype: HTML5
